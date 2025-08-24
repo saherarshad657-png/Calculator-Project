@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Bat-Ball Stump Game</title>
+  <link rel="stylesheet" href="cricket.css">
+</head>
+<body>
+    <h1>Bat Ball Stump Game</h1>
+    
+    <button onclick=" userChoiceMsg='You have chosen bat';
+    let randomNumber=Math.random()*3;
+    let computerChoice;
+    if(randomNumber>0 && randomNumber<=1){
+         computerChoice='Bat';
+        console.log('Computer choice is Bat');
+    }else if(randomNumber>1 && randomNumber<=2){
+         computerChoice='Ball';
+        console.log('Computer choice is Ball');
+    }else{
+        computerChoice='stump';
+        console.log('Computer choice is stump');}
+
+       let result;
+     if(computerChoice=='Ball'){
+          result='User Won';
+    }else if(computerChoice=='bat'){
+          result='its a tie';
+    }else if(computerChoice=='stump'){
+           result='Computer has won';
+    }
+
+    alert(`you have chosen bat. Computer choice is ${computerChoice} and  ${ result}`)
+    ">bat</button>
+    
+    <button onclick=" 
+     randomNumber=Math.random()*3;
+    if(randomNumber>0 && randomNumber<=1){
+         computerChoice='Bat';
+        console.log('Computer choice is Bat');
+    }else if(randomNumber>1 && randomNumber<=2){
+         computerChoice='Ball';
+        console.log('Computer choice is Ball');
+    }else{
+        computerChoice='stump';
+        console.log('Computer choice is stump');}
+
+       
+     if(computerChoice=='Ball'){
+          result='its a tie';
+    }else if(computerChoice=='bat'){
+          result='Computer has won';
+    }else if(computerChoice=='stump'){
+           result='user has won';
+    }
+     alert(`you have chosen ball. Computer choice is ${computerChoice} and  ${ result}`)
+    ">Ball</button>
+
+    <button onclick="
+     randomNumber=Math.random()*3;
+    computerChoice='stump';
+    if(randomNumber>0 && randomNumber<=1){
+         computerChoice='Bat';
+        console.log('Computer choice is Bat');
+    }else if(randomNumber>1 && randomNumber<=2){
+         computerChoice='Ball';
+        console.log('Computer choice is Ball');
+    }else{
+        computerChoice='stump';
+        console.log('Computer choice is stump');}
+
+       
+     if(computerChoice=='Ball'){
+          result='Computer wins';
+    }else if(computerChoice=='bat'){
+          result='User won';
+    }else if(computerChoice=='stump'){
+           result='its a tie';
+    }
+
+    alert(`you have chosen stump. Computer choice is ${computerChoice} and  ${ result}`)
+    ">Stump</button>
+</body>
+</html>

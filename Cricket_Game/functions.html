@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Functions</title>
+
+</head>
+<body>
+    
+ <h3 id="greeting"></h3>
+   
+
+
+    <script>
+     let myDate=new Date();
+     //console.log(myDate); 
+     let hours=myDate.getHours();
+    let heading= document.querySelector('#greeting');
+     console.log(hours);
+     if(hours>5 && hours<12){
+        heading.innerText='Good Morning';
+     }else if(hours>12 && hours<18){
+        heading.innerText='Good Afternoon';
+     }else{
+        heading.innerText='Good night';
+     }
+    </script>
+      
+</body>
+</html>
